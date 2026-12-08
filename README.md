@@ -9,18 +9,21 @@ on available food items.
 Developed as part of the Mobile Programming course
 at the University of Arkansas.
 
+## Technologies Used
+
+- Kotlin
+- XML
+- Android Studio
+- Android SDK
+- Room Database (SQLite)
+- Google Gemini AI API
+- Kotlin Coroutines
+
 ## Features
 
-- User authentication and account management
-- Pantry inventory tracking and categorization
-- AI-powered recipe and ingredient recommendations
-
-## Technologies
-
-- Android Studio
-- Mobile UI Development
-- Database Management
-- Large Language Models (LLMs)
+- User authentication and database integration
+- Pantry inventory management
+- AI API integration for personalized recipe recommendations
 
 ## Video Demonstration
 
