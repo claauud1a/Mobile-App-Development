@@ -24,7 +24,7 @@ at the University of Arkansas.
 
 ## Video Demonstration
 
-[![Mobile App Demo](Images/App.png)](https://drive.google.com/file/d/10Y3PkyU36cBEh7Sg-o-afd82CVEP9BQB/view?usp=sharing)
+[![Mobile App Demo](App.png)](https://drive.google.com/file/d/10Y3PkyU36cBEh7Sg-o-afd82CVEP9BQB/view?usp=sharing)
 
 *Click the image above to watch the application demo.*
 
